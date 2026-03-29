@@ -1,0 +1,33 @@
+{
+  "config": {
+    "num_hands": 1000,
+    "num_sessions": 1,
+    "bet": 1.0,
+    "num_decks": 6,
+    "blackjack_pays": 1.5,
+    "dealer_hits_soft_17": false,
+    "seed": null
+  },
+  "total_hands": 1000,
+  "wins": 448,
+  "losses": 454,
+  "pushes": 98,
+  "blackjacks": 52,
+  "busts": 157,
+  "total_bet": 1134.0,
+  "total_payout": 1172.0,
+  "net_gain": 38.0,
+  "win_rate": 0.448,
+  "loss_rate": 0.454,
+  "push_rate": 0.098,
+  "roi": 3.3509700176366843,
+  "avg_bet": 1.134,
+  "action_counts": {
+    "hit": 574,
+    "stand": 656,
+    "double": 113,
+    "split": 21
+  },
+  "execution_time": 0.05912899971008301,
+  "hands_per_second": 16912.175157758917
+}

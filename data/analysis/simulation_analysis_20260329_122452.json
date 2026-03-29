@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-03-29T12:24:52.114999",
+  "simulation_config": {
+    "num_hands": 1000,
+    "num_sessions": 1,
+    "bet": 1.0,
+    "num_decks": 6,
+    "blackjack_pays": 1.5,
+    "dealer_hits_soft_17": false,
+    "seed": null
+  },
+  "summary_stats": {
+    "config": {
+      "num_hands": 1000,
+      "num_sessions": 1,
+      "bet": 1.0,
+      "num_decks": 6,
+      "blackjack_pays": 1.5,
+      "dealer_hits_soft_17": false,
+      "seed": null
+    },
+    "total_hands": 1000,
+    "wins": 445,
+    "losses": 473,
+    "pushes": 82,
+    "blackjacks": 41,
+    "busts": 151,
+    "total_bet": 1151.0,
+    "total_payout": 1162.5,
+    "net_gain": 11.5,
+    "win_rate": 0.445,
+    "loss_rate": 0.473,
+    "push_rate": 0.082,
+    "roi": 0.999131190269331,
+    "avg_bet": 1.151,
+    "action_counts": {
+      "stand": 663,
+      "hit": 561,
+      "split": 34,
+      "double": 117
+    },
+    "execution_time": 0.05765223503112793,
+    "hands_per_second": 17345.381310196808
+  },
+  "analysis": {
+    "performance": {
+      "win_rate": 0.445,
+      "loss_rate": 0.473,
+      "push_rate": 0.082,
+      "roi": 0.999131190269331,
+      "net_gain": 11.5,
+      "hands_per_second": 17345.381310196808,
+      "theoretical_edge": -0.5,
+      "edge_comparison": 1.499131190269331
+    }
+  }
+}
